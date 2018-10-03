@@ -1,12 +1,10 @@
 ### INTRODUCTION
-Au cours de notre travail pour trouver le bon modèle CA pour IoT, nous avons analysé plusieurs modèles bien connus, à savoir le contrôle d'accès discrétionnaire (DAC) , le contrôle d'accès basé sur le rôle (RBAC) , [OrBAC] ; D'autres modèles ont examiné AC dans le contexte IoT en considérant leurs contraintes (grand nombre de dispositifs, hétérogénéité, nœuds contraints, ...), mais ils présentent tous des limitations dans l'IoT en ce qui concerne leur approche centralisée ou de nombreux problèmes de mise en œuvre.
-Nous pouvons classer les modèles AC à travers trois architectures:
-* Modèles centralisés: OrBAC, RBAC .
-* Modèles distribués: ABAC [11], UCON, PolyOrBAC , Multi-OrBAC .
-* Modèles hybrides: Smart-OrBAC .
 
-Le modele  PerBAC essaie de depasser les limites de ces differents controles d'acces en proposant quelques outils efficaces et simples.
-Pour la verification de l'efficacite du model une comparaison s'impose avec des modeles de reference a savoir **ABAC** , **RBAC**.
+Comme toutes les technologies émergentes, l'Internet des Objets connaît des difficultés de croissance. Naturellement, certains utilisateurs craignent que leurs données puissent être compromises par des appareils connectés à Internet. Et d'une certaine manière, plus vous avez d'appareils connectés à internet, plus vous êtes à risque.Cet ainsi que l'utilisation d'un contrôle d’accès s’avère  nécessaire pour restreindre  la permission d'un user a une ressource donnée. Chacun des protocoles utilises a des avantages comme des inconvénients le tout étant relatif au contexte d'application 
+
+Le model  PerBAC essaie de dépasser les limites de ces différents contrôles d’accès en proposant quelques outils efficaces et simples.
+
+Pour la verification de l’efficacité du model une comparaison s'impose avec des modeles de reference a savoir **ABAC** , **RBAC**.
 
 
 ## ABAC
