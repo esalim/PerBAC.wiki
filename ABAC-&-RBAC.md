@@ -11,7 +11,7 @@ Pour la verification de l’efficacité du model une comparaison s'impose avec d
 
 ## ABAC
 
-ABAC est l'un des derniers modèles AC à apparaître qui sont maintenant utilisés à très grande échelle. Il s'agit d'un concept génial de simplification de la gestion du contrôle d'accès ainsi que des règles de contrôle d'accès [11].
+ABAC est l'un des derniers modèles AC à apparaître qui sont maintenant utilisés à très grande échelle. Il s'agit d'un concept génial de simplification de la gestion du contrôle d'accès ainsi que des règles de contrôle d'accès.
 ABAC prend la décision d'accorder ou de refuser l'accès aux ressources en évaluant les attributs de diverses entités (objet, sujet, action et environnement). Pour cette raison, les attributs sont le composant principal et le concept clé sur lequel ABAC est construit, ils peuvent être n'importe quelle caractéristique des entités AC qui peuvent les caractériser.
 ### implementation
 Pour l'implementation de ABAC  le Projet [PHP-ABAC](https://github.com/CraftCamp/php-abac) sera requis
