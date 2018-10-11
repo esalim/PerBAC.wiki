@@ -25,3 +25,4 @@ Entite qui permet la gestion des politiques d'acces aux ressources demandees.Les
 **Policy Decision Point**
 
 PDP(Policy Decision Point) joue le role du maestro dans un orchestre. En effet c'est l'entite qui coordonne toutes  ces connexions.Elle recoit les donnees du noeud central et envoie une requete au PIP a fin d'extraire les informations supplementaires du USER. PDP enverra une requete au PAP pour la verification de la permission. 
+
