@@ -1,22 +1,23 @@
 ### INTRODUCTION
 
-Comme toutes les technologies émergentes, l'Internet des Objets connaît des difficultés de croissance. Naturellement, certains utilisateurs craignent que leurs données puissent être compromises par des appareils connectés à Internet. Et d'une certaine manière, plus vous avez d'appareils connectés à internet, plus vous êtes à risque.
+Like all emerging technologies, the Internet of Things is experiencing growing difficulties. Naturally, some users fear that their data may be compromised by other connected devices. And in a way, the more devices you have connected to the Internet, the more the risk you face.
 
-Cet ainsi que l'utilisation d'un contrôle d’accès s’avère  nécessaire pour restreindre  la permission d'un user a une ressource donnée. Chacun des protocoles utilises a des avantages comme des inconvénients le tout étant relatif au contexte d'application 
+Thus the use of access control is necessary to restrict user's permission to a given resource. Each of the protocols used has advantages as well as disadvantages, all of which are related to the application context 
 
-Le model  PerBAC essaie de dépasser les limites de ces différents contrôles d’accès en proposant quelques outils efficaces et simples.
+The PerBAC model tries to overcome the limitations of these different access control models by offering an effective and IoT-adapted solution.
 
-Pour la verification de l’efficacité du model une comparaison s'impose avec des models de reference a savoir **ABAC** , **RBAC**.
+For the verification of the efficiency of the model a comparison with reference models is necessary, namely with **ABAC** and **RBAC**.
 
 
 ## ABAC
 
-ABAC est l'un des derniers modèles AC à apparaître qui sont maintenant utilisés à très grande échelle. Il s'agit d'un concept génial de simplification de la gestion du contrôle d'accès ainsi que des règles de contrôle d'accès.
-ABAC prend la décision d'accorder ou de refuser l'accès aux ressources en évaluant les attributs de diverses entités (objet, sujet, action et environnement). Pour cette raison, les attributs sont le composant principal et le concept clé sur lequel ABAC est construit, ils peuvent être n'importe quelle caractéristique des entités AC qui peuvent les caractériser.
-### implementation
-Pour l'implementation de ABAC  le Projet [PHP-ABAC](https://github.com/CraftCamp/php-abac) sera requis
+ABAC is one of the latest AC models that are now being used on a very large scale. It is a brilliant concept for simplifying access control management and access control rules.
+ABAC makes the decision to grant or deny access to resources by assessing the attributes of various entities (object, subject, action and environment). For this reason, attributes are the main component and the key concept on which ABAC is built, they can be any characteristic of the AC entities that can characterize them.
 
-cloner le projet 
+### implementation
+To implement ABAC, the Project [PHP-ABAC](https://github.com/CraftCamp/php-abac) will be required
+
+clone the project 
 
 `git clone https://github.com/CraftCamp/php-abac.git`
 
@@ -215,7 +216,8 @@ cloner le projet
 ```
 
 
-ABAC étant protocole d’accès base sur les attributs des différentes entités.le fichier **policy_rules.yml** contient l'ensemble des politiques d’accès propre a notre ABAC.
+
+ABAC being an access protocol model based on the attributes. The file **policy_rules.yml** contains all the access policies specific to our ABAC.
 
 
 **User.php**
@@ -270,7 +272,7 @@ return [
 
 ```
 
-Le fichier retourne un ensemble d'objet  de la classe **User.php**. Elle retourne les objets sous forme de tableau de dimension 4.Chaque case du  tableau constitue un Objet users avec ces attributs.  
+The file returns a set of objects of the class **User.php**. It returns the objects in the form of a table of 4 dimensions. each cell of the table constitutes an Object users with these attributes.  
 
 
 
@@ -324,4 +326,4 @@ return [
 ];
 
 ```
-La definition des classes  **User.php**  & **Vehicles.php**  permet de tester le fonctionnement du controle d'acces **ABAC**.
+The definition of the **User.php** & **Vehicles.php** classes allows to test the functioning of the access control model **ABAC**.
