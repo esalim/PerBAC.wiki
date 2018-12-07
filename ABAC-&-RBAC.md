@@ -22,7 +22,8 @@ clone the project
 `git clone https://github.com/CraftCamp/php-abac.git`
 
 ### Using 
-`<?php
+```
+<?php
 
     require_once('vendor/autoload.php');
 
@@ -43,7 +44,7 @@ clone the project
     } else {
         echo("FAIL : The system didn't grant access\n");
     }
-`
+```
 
 **policy_rules.yml**
  ```
