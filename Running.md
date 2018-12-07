@@ -1,12 +1,11 @@
-Fonctionnnement
+Functioning
 ---------------
-Basé sur notre analyse de ces différents modèles dans la section précédente. Nous choisissons de construire notre modèle basé principalement sur ABAC comme un modèle global AC standard qui, d'une part utilise le concept d'attributs très avantageux dans les environnements décentralisés IoT, et d'autre part inclut plusieurs concepts abstraits et autres modèles AC génériques tels que RBAC. 
+Based on our analysis of these different models in the previous section. We choose to build our model based mainly on ABAC as a standard global AC model that, on the one hand, uses the very advantageous concept of attributes, and on the other hand includes the benefits of several abstract concepts and other generic AC models such as RBAC. 
 
-Nous avons travaillé pour enrichir ABAC avec non seulement des fonctionnalités supplémentaires d'OrBAC et de ses extensions, mais avec notre approche de sécurité originale qui répond aux exigences de base de l'IoT.
+We have worked to enrich ABAC with not only additional features of OrBAC and its extensions, but also with our original security approach that meets the basic requirements of the IoT.
 
 
-
-Perbac se base sur 3 entites a savoir :
+Perbac is based on 3 pillars :
 
 `Policy Information Point`
 
@@ -16,13 +15,12 @@ Perbac se base sur 3 entites a savoir :
 
 **Policy Information Point**
 
-PIP(Policy Information Point) comme son nom l'indique est en rapport avec les infos.En effet c'est l'entite qui  est charge d'extraire des infos supplementaires sur le User dans la base de donnees. le fichier **JSONattributs.json** contient les infos sur chaque User du parking.l'extraction des infos supplementaires permettra un meilleur controle
+PIP (Policy Information Point) as its name indicates is related to the information, since it is the entity that is responsible for extracting additional information about the User in the database. the file **JSONattributs.json** contains the information about each User in the parking. the extraction of the additional information will allow a better control
 
 **Policy Access Point**
 
-Entite qui permet la gestion des politiques d'acces aux ressources demandees.Les Permissions sont dans le fichier **JSONPermission.json** .
+Entity that allows the management of access policies to requested resources. Permissions are in the file **JSONPermission.json**.
 
 **Policy Decision Point**
 
-PDP(Policy Decision Point) joue le role du maestro dans un orchestre. En effet c'est l'entite qui coordonne toutes  ces connexions.Elle recoit les donnees du noeud central et envoie une requete au PIP a fin d'extraire les informations supplementaires du USER. PDP enverra une requete au PAP pour la verification de la permission. 
-
+PDP (Policy Decision Point) plays the role of the maestro in an orchestra. It receives the data from the central node and sends a request to the PIP to extract additional information from the USER. PDP sends then a request to the PAP for permission verification. 
