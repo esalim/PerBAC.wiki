@@ -22,8 +22,7 @@ clone the project
 `git clone https://github.com/CraftCamp/php-abac.git`
 
 ### Using 
-`
-<?php
+`<?php
 
     require_once('vendor/autoload.php');
 
