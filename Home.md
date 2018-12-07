@@ -6,6 +6,6 @@ Below are instructions for configuring your dev environment, tips and checklists
 
 Like every wiki, it is a community-driven project. Feel free to add content, request documentation on a specific topic or ask questions. This is the place to do it!
 
-# Video Youtube
+### Video Youtube
 
-'https://www.youtube.com/channel/UCm50d9f-W3FBl2K27OTt9uw'
+https://www.youtube.com/channel/UCm50d9f-W3FBl2K27OTt9uw
