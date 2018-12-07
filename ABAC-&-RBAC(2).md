@@ -1,17 +1,17 @@
 RBAC
 ====
 
-Le contrôle d'accès basé sur les rôles (« Role-Based Access Control » (RBAC)) est un modèle de contrôle d'accès à un système d'information dans lequel chaque décision d'accès est basée sur le rôle auquel l'utilisateur est associé. 
+Role-Based Access Control (RBAC) is an access control model in which each access decision is based on the role to which the user is associated. 
 
-Les utilisateurs exerçant des fonctions similaires peuvent être regroupés sous le même rôle. Un rôle, déterminé par une autorité centrale, associe à un sujet des autorisations d'accès sur un ensemble d'objets.
+Users performing similar functions can be grouped under the same role. A role, determined by a central authority, associates a subject with access authorizations to a set of objects.
 
 
 
 Implementation
 =============
-Pour l'implementation de ABAC  le Projet [zend-permissions-rbac](https://docs.zendframework.com/zend-permissions-rbac/) sera requis
+To implement ABAC the Project [zend-permissions-rbac] (https://docs.zendframework.com/zend-permissions-rbac/) will be required
 
-cloner le projet 
+clone le projet 
 
 `git clone https://github.com/zendframework/zend-permissions-rbac.git`
 
@@ -46,16 +46,16 @@ $rbac1 = new \Zend\Permissions\Rbac\Rbac();
 $rbac2 = new \Zend\Permissions\Rbac\Rbac();
 $rbac3 = new \Zend\Permissions\Rbac\Rbac();
 
-// creation des differents  roles
+// create  roles
 $developpeur  = new \MIT\Role('developpeur');
 $comptable = new \MIT\Role('comptable');
 $secretaire = new \MIT\Role('secretaire');
-//ajout des roles 
+// add  roles 
 $rbac1->addRole($developpeur);
 $rbac2->addRole($comptable);
 $rbac3->addRole($secretaire);
 
-// Ajout des differentes permissions aux differents roles 
+// add permissions to roles 
  $comptable->addPermission('zoneA');
  $comptable->addPermission('zoneB');
  $comptable->addPermission('zoneC');
@@ -68,7 +68,7 @@ $developpeur->addPermission('zoneB');
 $secretaire->addPermission('zoneB');
 
 
-// affichage 
+// Display
 
 $compteur1=0;
 $machaine="reserve";
@@ -124,8 +124,9 @@ echo "-------vous n'avez pas la permission donc Vous ne pouvez pas accéder a ce
 }
 fclose($monfichier);
 ```
-**$_POST['uname']**, **$_POST['psw']** sont des infos récupérés a partir du formulaire dans la page **Login.html**
+**$_POST['uname']**, **$_POST['psw']** are information retrieved from the form on the page **Login.html**
 
-le fichier contient la definition des différents roles qui sont **développeur**,**secrétaire**,**comptable**.
-On attribuera  chaque role et une permission a une ressource donnée. L'affichage permettra de montrer le résultat du contrôle d’accès **RBAC**.
+
+The file contains the definition of the different roles, namely **developer**, **secretary**, **accountant**.
+Each role and permission will be assigned to a given resource. The display permits to show the result of the access control model **RBAC**.
 
